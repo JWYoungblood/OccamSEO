@@ -19,7 +19,7 @@ Occam SEO LLC is founded and run by John W. Youngblood. The agency's approach is
 - [Rate Card](https://www.occam-seo.com/pricing.html): Current prices for all services. As of December 2026:
   - SEO Audit: $300 flat fee
   - Website Cleanup (fixes to an existing site, plus Google Business Profile optimization): $80/hour, estimated after an audit
-  - Website Design: $1,000 plus $60/hour for additional work; includes technical SEO, local SEO, content strategy, and Google Business Profile setup
+  - Website Design: $1,000 plus $60/hour for additional work; includes technical SEO, local SEO, and content strategy
   - The Razor Package (ongoing SEO, AI search visibility, and website updates): $1,200/month, 3-month minimum
   - Consulting (ongoing SEO and marketing advice): $300/month
 
